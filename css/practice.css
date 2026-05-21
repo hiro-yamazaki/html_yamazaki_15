@@ -1,0 +1,63 @@
+/* ============================================
+   Practice用レイアウト上書き
+   パターン: セクションは全幅 / 中身は1200pxで中央寄せ
+   style.css の後に読み込むこと
+   ============================================ */
+
+/* 共通の中央寄せコンテナ */
+.inner {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* ヘッダーを全幅に */
+.header {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  display: block;
+}
+
+.header .inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 20px;
+}
+
+/* メインビジュアル内のテキストを1200pxに */
+.mainvisual__inner {
+  max-width: 1200px;
+  width: 100%;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* contentラッパーの幅制限を撤廃 */
+.content {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Courseリストの旧負マージンを打ち消し */
+.course__list {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Courseセクションだけ少し広めに (画像と文章のバランスのため) */
+.course .inner {
+  max-width: 1400px;
+}
+
+/* About写真4枚をテキストより少し広く配置 */
+.about__images {
+  max-width: 1400px;
+  margin: 0 auto;
+}
